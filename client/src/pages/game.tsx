@@ -72,7 +72,7 @@ export default function Game() {
           ));
           setFlippedCards([]);
           setWrongCards([]);
-        }, 1000);
+        }, 1500);
       }
     }
   };
